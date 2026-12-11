@@ -6,7 +6,7 @@ It starts from a16z's essay [Welcome to the B2A Economy](https://www.a16z.news/p
 
 **Live dashboard:**[https://andcalcagnonyc.github.io/b2a-dashboard/] (also on [claude.ai](https://claude.ai/artifact/3SZtPVT6e7Yy5D3jh7FhXu))
 
-**Current edition:** 2026.11 (data as of November 11, 2026). Updated monthly.
+**Current edition:** 2026.12 (data as of December 11, 2026). Updated monthly.
 
 Designed by [Andrea Calcagno](https://www.linkedin.com/in/andreacalcagno/).
 
@@ -19,21 +19,21 @@ Everything the dashboard shows is available in `data/`, rebuilt for each edition
 | File | Rows | Contents |
 |---|---|---|
 | `b2a-dataset.json` | | The complete dataset in one file |
-| `signals.csv` | 26 | Actuals with value, period, evidence class, verification status and source |
-| `series.csv` | 31 | Context time series |
+| `signals.csv` | 31 | Actuals with value, period, evidence class, verification status and source |
+| `series.csv` | 34 | Context time series |
 | `model_scenarios.csv` | 82 | History and the conservative, base and accelerated paths for each modelled measure |
-| `published_forecasts.csv` | 31 | Third-party forecasts as stated, with publisher and scope |
+| `published_forecasts.csv` | 33 | Third-party forecasts as stated, with publisher and scope |
 | `sectors.csv` | 12 | Impact scores by year for each industry |
-| `sector_evidence.csv` | 34 | The evidence behind each sector |
+| `sector_evidence.csv` | 40 | The evidence behind each sector |
 | `technologies.csv` | 15 | Technology areas, maturity and mainstream year |
-| `technology_traction.csv` | 28 | Funding and adoption items by technology |
-| `sources.csv` | 91 | Every document cited |
+| `technology_traction.csv` | 35 | Funding and adoption items by technology |
+| `sources.csv` | 116 | Every document cited |
 
 Every CSV row carries its edition. Source ids link each table to `sources.csv`.
 
 How the data is collected, classified, modelled and reviewed is in [METHODOLOGY.md](METHODOLOGY.md).
 
-To cite: *B2A Economy dataset, edition 2026.11, by Andrea Calcagno. https://github.com/andcalcagnonyc/b2a. CC BY 4.0.* A `CITATION.cff` file is included.
+To cite: *B2A Economy dataset, edition 2026.12, by Andrea Calcagno. https://github.com/andcalcagnonyc/b2a. CC BY 4.0.* A `CITATION.cff` file is included.
 
 Found an error? Open an issue with the figure and a link to the source you believe is right.
 
@@ -42,8 +42,8 @@ Found an error? Open an issue with the figure and a link to the source you belie
 | View | Contents |
 |---|---|
 | Overview | The thesis, four headline measures, the article's six main numbers, how agents reach a business, who is expected to win, what could slow it down |
-| Signals | 26 actuals from the article and from independent sources, plus 6 context series |
-| Forecasts | 6 measures projected to 2030 with a scenario band, published third-party forecasts plotted on top, and 19 further published predictions |
+| Signals | 31 actuals from the article and from independent sources, plus 6 context series |
+| Forecasts | 6 measures projected to 2030 with a scenario band, published third-party forecasts plotted on top, and 21 further published predictions |
 | Sectors | 12 industries scored 0 to 5 by year for agent-driven change, with evidence for each |
 | Technologies | 15 technology areas with maturity today and the estimated year each becomes mainstream |
 | Methodology | Production pipeline, evidence classes, scenario model, scoring rubric, QA log, update log and all sources |

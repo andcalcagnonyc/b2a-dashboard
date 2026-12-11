@@ -1,8 +1,8 @@
 {
   "meta": {
-    "asOf": "Nov 11, 2026",
-    "version": "2026.11",
-    "nextUpdate": "Dec 2026",
+    "asOf": "Dec 11, 2026",
+    "version": "2026.12",
+    "nextUpdate": "Jan 2027",
     "currentYear": 2026,
     "thesis": "AI agents are becoming customers. Businesses that blocked bots now have to win them.",
     "summary": "This dashboard starts from a16z's B2A (business to agent) thesis, checks each of its numbers against the original source, adds independent context, and projects the main measures to 2030 under three scenarios. Move the year and scenario in the bar below and every view follows."
@@ -19,6 +19,12 @@
       "url": "https://www.a16z.news/p/welcome-to-the-b2a-economy",
       "published": "2026-11-11"
     },
+    "a16z_buy": {
+      "org": "a16z",
+      "title": "Welcome to the B2A Economy: How Agents Buy",
+      "url": "https://a16z.com/welcome-to-the-b2a-economy-how-agents-buy/",
+      "published": "2026-11-23"
+    },
     "shopify_q1": {
       "org": "Shopify (Q1 2026 earnings call, via Digital Commerce 360)",
       "title": "Shopify Q1 FY26: revenue, GMV and AI",
@@ -30,6 +36,12 @@
       "title": "Shopify revenue gains 32% as AI-referred orders rise 3.3x",
       "url": "https://ppc.land/shopify-revenue-gains-32-to-3-7bn-as-ai-referred-orders-rise-3-3x/",
       "published": "2026-11-03"
+    },
+    "shopify_bfcm": {
+      "org": "Shopify",
+      "title": "Entrepreneurship in action: Shopify merchants power $18.1 billion in sales over Black Friday Cyber Monday",
+      "url": "https://shopify.com/news/bfcm-data-2026",
+      "published": "2026-12-01"
     },
     "human_oct": {
       "org": "HUMAN Security",
@@ -55,23 +67,41 @@
       "url": "https://links.me/blog/ai/state-of-ecommerce-2026-ai-shopper-journey/",
       "published": "2026-09-15"
     },
+    "similarweb_cart": {
+      "org": "Similarweb",
+      "title": "The cart moved into the AI answer",
+      "url": "https://www.similarweb.com/blog/ecommerce/retail-insights/the-cart-moved-into-ai/",
+      "published": "2026-12-03"
+    },
     "similarweb_ai": {
       "org": "Similarweb",
       "title": "The AI consumer journey",
       "url": "https://aisearch.similarweb.com/blog/ai-consumer-journey/",
       "published": "2026-03-19"
     },
-    "openai_wau": {
-      "org": "OpenAI (via AFP / Kuwait Times)",
-      "title": "OpenAI aims to make ChatGPT an app store for AI",
-      "url": "https://kuwaittimes.com/article/50699/world/openai-aims-to-make-chatgpt-an-app-store-for-ai/",
-      "published": "2026-09-30"
+    "openai_devday": {
+      "org": "OpenAI",
+      "title": "DevDay 2026 recap",
+      "url": "https://openai.com/index/devday-2026-recap/",
+      "published": "2026-09-29"
+    },
+    "openai_1b": {
+      "org": "OpenAI",
+      "title": "A milestone in expanding access to AI",
+      "url": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/",
+      "published": "2026-08-31"
+    },
+    "tc_900m": {
+      "org": "TechCrunch",
+      "title": "ChatGPT reaches 900M weekly active users",
+      "url": "https://techcrunch.com/2026/02/27/chatgpt-reaches-900m-weekly-active-users",
+      "published": "2026-02-27"
     },
     "chatgpt_hist": {
-      "org": "OpenAI statements (compiled by Backlinko, The Next Web and AFP)",
+      "org": "OpenAI statements to August 2025 (compiled by Backlinko)",
       "title": "ChatGPT statistics",
       "url": "https://backlinko.com/chatgpt-stats",
-      "published": "2026"
+      "published": "2025"
     },
     "github_octoverse": {
       "org": "GitHub",
@@ -109,6 +139,12 @@
       "url": "https://digiday.com/marketing/chatgpt-is-about-to-show-brands-their-mention-count/",
       "published": "2026-11-09"
     },
+    "tnw_ads": {
+      "org": "OpenAI CFO at the Axios AI+ Summit (via The Next Web)",
+      "title": "ChatGPT ads hit a $3bn run rate on Cyber Monday",
+      "url": "https://thenextweb.com/news/chatgpt-ads-3bn-run-rate-cyber-monday-friar",
+      "published": "2026-12-07"
+    },
     "tc_instinct": {
       "org": "TechCrunch",
       "title": "Instinct raises $1B Series C at a $10B valuation",
@@ -121,10 +157,10 @@
       "url": "https://www.imperva.com/blog/bad-bot-report-2026-bots-agentic-age/",
       "published": "2026-04-29"
     },
-    "cloudflare_june": {
-      "org": "Cloudflare Radar (via SiliconANGLE)",
-      "title": "Bot and agent traffic passes human traffic",
-      "url": "https://siliconangle.com/2026/06/04/ai-agent-web-traffic-surpassed-humans-lending-weight-dead-internet-theory/",
+    "cloudflare_decoder": {
+      "org": "Cloudflare Radar (via The Decoder)",
+      "title": "Cloudflare CEO says the web's future is pay to crawl as bots overtake human traffic",
+      "url": "https://the-decoder.com/cloudflare-ceo-says-the-webs-future-is-pay-to-crawl-as-bots-overtake-human-traffic/",
       "published": "2026-06-04"
     },
     "cloudflare_2025": {
@@ -145,6 +181,42 @@
       "url": "https://business.adobe.com/blog/ai-traffic-higher-revenue-per-visit-retail-holiday",
       "published": "2026-10-29"
     },
+    "adobe_cm": {
+      "org": "Adobe",
+      "title": "US Cyber Monday hits record $15.6 billion online with AI traffic to retail sites up 91%",
+      "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record",
+      "published": "2026-12-01"
+    },
+    "adobe_nov": {
+      "org": "Adobe Analytics (via Chain Store Age)",
+      "title": "Online holiday spending off to a record start",
+      "url": "https://chainstoreage.com/adobe-online-holiday-spending-record-setting-825b-start",
+      "published": "2026-11-25"
+    },
+    "salesforce_cw": {
+      "org": "Salesforce",
+      "title": "The First Agentic Holiday Season: Cyber Week 2026 results",
+      "url": "https://salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026",
+      "published": "2026-12-03"
+    },
+    "bain_reality": {
+      "org": "Bain & Company",
+      "title": "Reality Check: Agentic Commerce in Retail",
+      "url": "https://www.bain.com/insights/reality-check-agentic-commerce-in-retail-interactive/",
+      "published": "2026-11-20"
+    },
+    "akamai_bf": {
+      "org": "Akamai",
+      "title": "Black Friday 2026: AI Agents Reached Checkout",
+      "url": "https://akamai.com/blog/trends/black-friday-2026-ai-agents-checkout",
+      "published": "2026-11-30"
+    },
+    "clarity_bf": {
+      "org": "Microsoft Clarity",
+      "title": "What AI Agents Did on Black Friday and Cyber Monday 2026",
+      "url": "https://clarity.microsoft.com/blog/ai-agents-black-friday-cyber-monday",
+      "published": "2026-12-03"
+    },
     "adobe_jul": {
       "org": "Adobe Analytics (via Digital Commerce 360)",
       "title": "AI referral traffic data, July 2026",
@@ -164,16 +236,28 @@
       "published": "2026-01-07"
     },
     "mcp_registry": {
+      "org": "Official MCP registry (public API, counted by this project)",
+      "title": "Server list, latest versions",
+      "url": "https://registry.modelcontextprotocol.io/v0/servers?version=latest",
+      "published": "2026-12-11"
+    },
+    "mcp_oct": {
       "org": "eSEOspace (crawl of the official MCP registry)",
       "title": "State of MCP, October 2026",
       "url": "https://eseospace.com/blog/state-of-mcp-october-2026/",
       "published": "2026-10-28"
     },
+    "mcp_two": {
+      "org": "Model Context Protocol blog",
+      "title": "Two Years of MCP Builders",
+      "url": "https://blog.modelcontextprotocol.io/posts/mcp-turns-two/",
+      "published": "2026-11-24"
+    },
     "google_code": {
       "org": "Google (via TechSpot)",
       "title": "AI now generates 75% of new code at Google",
       "url": "https://www.techspot.com/news/112152-google-ai-now-generates-75-new-code-up.html",
-      "published": "2026-04"
+      "published": "2026-04-23"
     },
     "chartbeat": {
       "org": "Chartbeat (via Relevant Audience)",
@@ -185,7 +269,7 @@
       "org": "Walmart (via PPC Land, citing WIRED)",
       "title": "Walmart's ChatGPT checkout results",
       "url": "https://ppc.land/walmarts-chatgpt-checkout-flopped-heres-what-comes-next/",
-      "published": "2026-03-18"
+      "published": "2026-03-22"
     },
     "mckinsey_ac": {
       "org": "McKinsey (via Digital Commerce 360)",
@@ -197,7 +281,7 @@
       "org": "Morgan Stanley Research",
       "title": "Agentic commerce: market impact and outlook",
       "url": "https://www.morganstanley.com/insights/articles/agentic-commerce-market-impact-outlook",
-      "published": "2025-12"
+      "published": "2025-12-08"
     },
     "emarketer_2026": {
       "org": "EMARKETER",
@@ -205,11 +289,17 @@
       "url": "https://www.emarketer.com/content/ai-commerce-2026",
       "published": "2026-01"
     },
-    "ppc_muse": {
-      "org": "HUMAN Security (via PPC Land)",
-      "title": "Meta's Muse accounts for 72% of AI agent requests",
-      "url": "https://ppc.land/metas-muse-accounts-for-72-of-ai-agent-requests-human-finds/",
+    "human_muse": {
+      "org": "HUMAN Security",
+      "title": "Is Meta's Muse the first mass-market AI agent? What our traffic data shows",
+      "url": "https://www.humansecurity.com/learn/blog/meta-muse-agentic-traffic/",
       "published": "2026-09-28"
+    },
+    "human_bf": {
+      "org": "HUMAN Security",
+      "title": "How AI Agents Shopped on Black Friday and Cyber Monday",
+      "url": "https://www.humansecurity.com/learn/blog/ai-agents-black-friday-cyber-monday-2026/",
+      "published": "2026-12-01"
     },
     "bain_ac": {
       "org": "Bain & Company",
@@ -221,7 +311,13 @@
       "org": "EMARKETER",
       "title": "Retailers hold AI commerce advantage over ChatGPT",
       "url": "https://www.emarketer.com/content/retailers-hold-ai-commerce-advantage-over-chatgpt",
-      "published": "2026-08"
+      "published": "2026-07-23"
+    },
+    "emarketer_us": {
+      "org": "EMARKETER",
+      "title": "US Ecommerce 2026",
+      "url": "https://www.emarketer.com/content/us-ecommerce-2026",
+      "published": "2026-08-27"
     },
     "juniper_ac": {
       "org": "Juniper Research (via TechNode Global)",
@@ -266,16 +362,28 @@
       "published": "2025-06-25"
     },
     "gartner_2027": {
-      "org": "Gartner (via IT Brief)",
-      "title": "Top Strategic Predictions for 2027 and Beyond",
-      "url": "https://itbrief.com.au/story/gartner-forecasts-ai-strain-on-services-costs-jobs",
-      "published": "2026-09-28"
-    },
-    "gartner_spend_may": {
       "org": "Gartner",
-      "title": "Worldwide AI spending to grow 47% in 2026",
-      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-05-19-gartner-forecasts-worldwide-ai-spending-to-grow-47-percent-in-2026",
-      "published": "2026-05-19"
+      "title": "Top Strategic Predictions for 2027 and Beyond",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-09-15-gartner-unveils-top-strategic-predictions-for-2027-and-beyond",
+      "published": "2026-09-15"
+    },
+    "gartner_spend_sep": {
+      "org": "Gartner",
+      "title": "Worldwide AI spending to grow 49.5% in 2026",
+      "url": "https://gartner.com/en/newsroom/press-releases/2026-09-16-gartner-forecasts-worldwide-ai-spending-to-grow-49-point-5-percent-in-2026",
+      "published": "2026-09-16"
+    },
+    "gartner_spend_nov": {
+      "org": "Gartner",
+      "title": "AI infrastructure spending to represent 59% of total global AI spending in 2027",
+      "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-12-gartner-forecasts-artificial-intelligence-infrastructure-spending-to-represent-59-percent-of-total-global-artificial-intelligence-spending-in-2027",
+      "published": "2026-11-12"
+    },
+    "gartner_3q26": {
+      "org": "Gartner 3Q26 AI spending forecast (via Software Strategies Blog)",
+      "title": "Gartner's $4.05T AI forecast and Forrester's Predictions 2027",
+      "url": "https://softwarestrategiesblog.com/2026/11/02/forrester-gartner-ai-spending-2027-slowdown/",
+      "published": "2026-11-02"
     },
     "gartner_2q26": {
       "org": "Gartner 2Q26 AI spending forecast (via Software Strategies Blog)",
@@ -313,6 +421,12 @@
       "url": "https://insurance-canada.ca/2025/12/04/deloitte-technology-predictions-ai-reality/",
       "published": "2025-12-04"
     },
+    "idc_fs27": {
+      "org": "IDC",
+      "title": "FutureScape 2027",
+      "url": "https://www.idc.com/resource-center/press-releases/idc-futurescape-2027-predicts-60-of-enterprises-will-run-a-majority-of-their-business-processes-ai-first-by-2029-up-from-13-in-2026/",
+      "published": "2026-10-27"
+    },
     "idc_agents": {
       "org": "IDC",
       "title": "Agent Adoption: The IT Industry's Next Great Inflection Point",
@@ -341,7 +455,7 @@
       "org": "EMARKETER (via PPC Land)",
       "title": "US AI ad spend hits $68B by 2030",
       "url": "https://ppc.land/emarketer-says-us-ai-ad-spend-hits-68bn-by-2030-and-chatgpt-misses-most-of-it/",
-      "published": "2026-06-04"
+      "published": "2026-06-09"
     },
     "gartner_b2b": {
       "org": "Gartner (via Digital Commerce 360)",
@@ -362,7 +476,7 @@
       "published": "2026-10-15"
     },
     "forkast_x402": {
-      "org": "Forkast (citing CoinDesk and Artemis)",
+      "org": "Forkast (citing CoinDesk)",
       "title": "x402: 200 million transactions later, real volume is still tiny",
       "url": "https://forkast.news/the-x402-foundation-activated-a-27-year-old-internet-code-200-million-transactions-later-the-real-volume-is-still-tiny/",
       "published": "2026-08-04"
@@ -374,7 +488,7 @@
       "published": "2026-09-18"
     },
     "forkast_trust": {
-      "org": "Forkast (citing Riskified and PYMNTS)",
+      "org": "Forkast (citing Riskified)",
       "title": "73% use AI for shopping, 55% won't let it buy anything",
       "url": "https://forkast.news/73-use-ai-for-shopping-55-wont-let-it-buy-anything-the-trust-gap-is-widening/",
       "published": "2026-07-17"
@@ -383,7 +497,7 @@
       "org": "Phocuswright (via PhocusWire)",
       "title": "AI surge: US behavioural shift in travel, 2026",
       "url": "https://www.phocuswire.com/ai-surge-us-behavioral-shift-travel-phocuswright-research-2026",
-      "published": "2026"
+      "published": "2026-07-28"
     },
     "expedia_skift": {
       "org": "Expedia survey (via Skift)",
@@ -434,9 +548,9 @@
       "published": "2026-05-26"
     },
     "harvey": {
-      "org": "Entrepreneur Loop (secondary, unverified)",
-      "title": "Harvey valued at $15.5B",
-      "url": "https://entrepreneurloop.com/harvey-ai-valuation-15-5b/",
+      "org": "Harvey",
+      "title": "Harvey raises $550M at a $15.5B valuation",
+      "url": "https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence",
       "published": "2026-09-09"
     },
     "tempo_fortune": {
@@ -482,10 +596,10 @@
       "published": "2026-06-03"
     },
     "atlas_shut": {
-      "org": "Let's Data Science",
-      "title": "OpenAI shutters Atlas, folds features into ChatGPT",
-      "url": "https://letsdatascience.com/news/openai-shutters-atlas-folds-features-into-chatgpt-2116216f",
-      "published": "2026-08"
+      "org": "TechCrunch",
+      "title": "OpenAI is shutting down Atlas, but its AI browser ambitions are still growing",
+      "url": "https://techcrunch.com/2026/07/09/openai-is-shutting-down-atlas-but-its-ai-browser-ambitions-are-still-growing/",
+      "published": "2026-07-09"
     },
     "parallel": {
       "org": "Pulse 2.0",
@@ -493,22 +607,22 @@
       "url": "https://pulse2.com/parallel-web-systems-100-million-series-b-at-2-billion-valuation-raised-to-scale-ai-agent-web-infrastructure/amp/",
       "published": "2026-04-29"
     },
-    "stellagent": {
-      "org": "Stellagent (secondary)",
-      "title": "OpenAI scales back Instant Checkout",
-      "url": "https://stellagent.ai/insights/openai-scales-back-instant-checkout",
-      "published": "2026-03"
+    "tc_checkout": {
+      "org": "TechCrunch",
+      "title": "OpenAI's plans to make ChatGPT more like Amazon aren't going so well",
+      "url": "https://techcrunch.com/2026/03/24/openais-plans-to-make-chatgpt-more-like-amazon-arent-going-so-well",
+      "published": "2026-03-24"
     },
     "profound_d": {
-      "org": "Enterprise DNA (secondary)",
-      "title": "Profound raises $180M Series D",
-      "url": "https://enterprisedna.co/resources/news/profound-aeo-180m-series-d-ai-search-marketing-2026",
+      "org": "The Next Web",
+      "title": "Profound raised $180m at a $1.8bn valuation",
+      "url": "https://thenextweb.com/news/profound-180m-series-d-ai-answer-engine-optimisation",
       "published": "2026-09-15"
     },
     "braintrust": {
-      "org": "Pulse",
-      "title": "Braintrust lands $80M funding round",
-      "url": "https://www.pulse.bot/ai/news/braintrust-lands-80m-funding-round-to-become-the-observability-layer-for-ai-c2222350-8fba-4702-bb11-eb33d5112749",
+      "org": "SiliconANGLE",
+      "title": "Braintrust lands $80M funding round to become the observability layer for AI",
+      "url": "https://siliconangle.com/2026/02/17/braintrust-lands-80m-series-b-funding-round-become-observability-layer-ai",
       "published": "2026-02-17"
     },
     "daytona": {
@@ -525,9 +639,9 @@
     },
     "sierra": {
       "org": "CMSWire",
-      "title": "Sierra raises $950M at $15B valuation",
-      "url": "https://www.cmswire.com/customer-experience/sierra-raises-950m-at-15b-valuation-eyes-transformation-beyond-customer-support/",
-      "published": "2026-05-04"
+      "title": "Sierra hits $30B valuation on $1.75B Series F",
+      "url": "https://www.cmswire.com/contact-center/sierra-hits-30b-valuation-on-175b-series-f/",
+      "published": "2026-11-23"
     },
     "agentmail": {
       "org": "TechCrunch",
@@ -547,17 +661,53 @@
       "url": "https://siliconangle.com/2026/06/08/apple-debuts-siri-ai-personal-assistant-built-gemini/",
       "published": "2026-06-08"
     },
-    "emarketer_perplexity": {
-      "org": "EMARKETER",
-      "title": "Perplexity Comet, Amazon and the AI shopping agents ruling",
-      "url": "https://www.emarketer.com/content/perplexity-comet-amazon-ai-shopping-agents-ruling",
-      "published": "2026"
+    "eweek_comet": {
+      "org": "eWeek",
+      "title": "Amazon vs. Perplexity: why the Comet iOS claim survived",
+      "url": "https://www.eweek.com/news/amazon-perplexity-comet-ios-cfaa-ruling/",
+      "published": "2026-12-04"
     },
     "shopappy": {
       "org": "Shopappy (secondary analysis)",
       "title": "Agent chargeback rules, holiday 2026",
       "url": "https://shopappy.com/payments/card-networks/agent-chargeback-rules-holiday-2026",
-      "published": "2026"
+      "published": "2026-08-24"
+    },
+    "wells_ab": {
+      "org": "American Banker",
+      "title": "Wells Fargo wants customers to prove they've revoked AI agents",
+      "url": "https://www.americanbanker.com/news/wells-fargo-wants-customers-to-prove-theyve-revoked-ai-agents",
+      "published": "2026-11-02"
+    },
+    "visa_ready": {
+      "org": "Visa",
+      "title": "Visa expands Agentic Ready to help scale trusted AI commerce globally",
+      "url": "https://corporate.visa.com/en/sites/visa-perspectives/newsroom/visa-agentic-ready-expansion.html",
+      "published": "2026-11-17"
+    },
+    "kernel": {
+      "org": "The AI Insider",
+      "title": "Kernel raises $60M Series B led by Lightspeed",
+      "url": "https://theaiinsider.tech/2026/12/04/kernel-raises-60m-series-b-led-by-lightspeed-to-build-the-best-infrastructure-layer-for-ai-agents-to-use-the-internet/",
+      "published": "2026-12-04"
+    },
+    "crowdstrike_fiddler": {
+      "org": "CrowdStrike",
+      "title": "CrowdStrike to Acquire Fiddler to Deliver Falcon Observe for AI Agent Observability",
+      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-to-acquire-fiddler/",
+      "published": "2026-11-03"
+    },
+    "f5_zenity": {
+      "org": "SiliconANGLE",
+      "title": "F5 to acquire AI agent security specialist Zenity for $700M",
+      "url": "https://siliconangle.com/2026/12/04/f5-to-acquire-ai-agent-security-specialist-zenity-for-700m/",
+      "published": "2026-12-04"
+    },
+    "apple_ios272": {
+      "org": "The Next Web",
+      "title": "Apple's iOS 27.2 gives Siri AI a memory and five more languages",
+      "url": "https://thenextweb.com/news/ios-27-2-siri-ai-memory-languages-excluded-apps-eu",
+      "published": "2026-10-27"
     }
   },
   "signalGroups": [
@@ -584,7 +734,7 @@
       "group": "coding",
       "top": true,
       "who": "GitHub",
-      "label": "of pull requests began as an agent's draft",
+      "label": "of pull requests were started by an agent",
       "value": 40,
       "prev": 17,
       "display": "40%+",
@@ -617,7 +767,7 @@
       "group": "commerce",
       "top": true,
       "who": "HUMAN Security",
-      "label": "growth in agentic browser traffic in two months",
+      "label": "growth in AI agent requests in two months",
       "value": 8,
       "display": "8x",
       "unit": "x",
@@ -626,7 +776,7 @@
       "cls": "reported",
       "verified": "yes",
       "via": "a16z article",
-      "note": "+697.5% from August to October. Measured on HUMAN's own customer network, which leans toward ecommerce, media and travel. It is not the whole web. Part of the jump is one new agent, Meta's Muse, launched Sep 8."
+      "note": "HUMAN puts October at about eight times August (+697.5%) and 2.6 times September. Measured on HUMAN's own customer network, which leans toward ecommerce, media and travel. It is not the whole web. Part of the jump is one new agent, Meta's Muse, launched Sep 8. No November edition had been published by Dec 11."
     },
     {
       "id": "stripe_cli",
@@ -691,6 +841,49 @@
       "note": "From the Q1 2026 earnings call. By Q3 2026 Shopify reported 3.3x year over year on a much larger base."
     },
     {
+      "id": "shop_bfcm",
+      "group": "commerce",
+      "who": "Shopify",
+      "label": "growth in orders from AI channels over the Black Friday weekend, year over year",
+      "value": 6.6,
+      "display": "6.6x",
+      "unit": "x",
+      "period": "Black Friday to Cyber Monday 2026",
+      "src": "shopify_bfcm",
+      "cls": "reported",
+      "verified": "yes",
+      "note": "AI-driven traffic to merchant storefronts rose 5.8x over the same weekend. Shopify does not define AI channels. Total sales were $18.1B, up 24%."
+    },
+    {
+      "id": "sf_cyber",
+      "group": "commerce",
+      "who": "Salesforce",
+      "label": "of global online sales in Cyber Week were influenced by AI and agents",
+      "value": 77.5,
+      "display": "$77.5B",
+      "unit": "$B",
+      "period": "Nov 24 to 30, 2026",
+      "src": "salesforce_cw",
+      "cls": "estimate",
+      "verified": "yes",
+      "note": "Nearly one dollar in four of $352.4B. Influenced is not defined, and the figure is extrapolated from Salesforce data, third-party data and market assumptions. It is not a count of purchases made by agents."
+    },
+    {
+      "id": "a16z_checkout",
+      "group": "commerce",
+      "who": "a16z test",
+      "label": "of agent runs reached the end of the checkout form on stores with guest checkout",
+      "value": 81,
+      "display": "81%",
+      "unit": "%",
+      "period": "Oct 22 to Nov 8, 2026",
+      "src": "a16z_buy",
+      "cls": "reported",
+      "verified": "yes",
+      "via": "a16z follow-up article",
+      "note": "From the second piece in a16z's series. The study logged 11,307 completed runs in all and does not say how many were on guest-checkout stores. Where a store demanded an account, no run got through the purchase. A controlled test, not live traffic."
+    },
+    {
       "id": "muse_share",
       "group": "commerce",
       "who": "Meta Muse",
@@ -709,17 +902,17 @@
       "id": "journeys",
       "group": "commerce",
       "who": "Similarweb",
-      "label": "of US shopper journeys visited an AI platform before a retail site",
+      "label": "of US shopper journeys to a retail site included an AI platform",
       "value": 11.4,
       "prev": 4.5,
       "display": "11.4%",
       "unit": "%",
-      "period": "Jun 2026, up from Jul 2024",
-      "src": "similarweb_journey",
+      "period": "Jun 2026, up from two years earlier",
+      "src": "similarweb_cart",
       "cls": "reported",
-      "verified": "partial",
+      "verified": "yes",
       "via": "a16z article (as about 11%, no link)",
-      "note": "US desktop sessions only, a qualifier the article leaves out. Read through a recap, not the original report."
+      "note": "US desktop journeys only, a qualifier the article leaves out. Confirmed this edition on Similarweb's own blog."
     },
     {
       "id": "stripe_docs",
@@ -769,16 +962,16 @@
       "id": "chatgpt_wau",
       "group": "platform",
       "who": "ChatGPT",
-      "label": "weekly active users",
+      "label": "weekly users",
       "value": 1.2,
       "display": "1.2B",
       "unit": "B",
       "period": "Sep 2026",
-      "src": "openai_wau",
+      "src": "openai_devday",
       "cls": "reported",
-      "verified": "partial",
+      "verified": "yes",
       "via": "a16z article (no link)",
-      "note": "Consistent across press coverage of OpenAI's DevDay. OpenAI's own pages could not be opened to confirm the wording."
+      "note": "OpenAI's DevDay recap refers to a collective 1.2B weekly users and does not define the term."
     },
     {
       "id": "chatgpt_ads",
@@ -792,7 +985,7 @@
       "src": "digiday_chatgpt",
       "cls": "reported",
       "verified": "yes",
-      "note": "Annualised ad run rate reached about $1B by September 2026. Context for Businesses in ChatGPT, which the article cites."
+      "note": "Annualised ad run rate reached about $1B by the end of August 2026. OpenAI's CFO has since cited $3B for Cyber Monday, a single day; that figure is listed under Advertising in the Sectors view. Context for the business listings in ChatGPT that the article cites."
     },
     {
       "id": "instinct",
@@ -812,29 +1005,29 @@
       "id": "muse_launch",
       "group": "platform",
       "who": "Meta Muse",
-      "label": "of daily agent requests within three weeks of launch",
+      "label": "of daily agent requests, on average, in its first weeks",
       "value": 72,
       "display": "~72%",
       "unit": "%",
-      "period": "data to Sep 27, 2026",
-      "src": "ppc_muse",
+      "period": "Sep 2026, window not stated",
+      "src": "human_muse",
       "cls": "reported",
-      "verified": "partial",
-      "note": "A HUMAN Security figure read through trade coverage. Muse launched on Sep 8, 2026, in the US only, with purchases through Link by Stripe."
+      "verified": "yes",
+      "note": "From HUMAN's own post of Sep 28, which gives no observation window. HUMAN's September report dates the launch to Sep 8. Measured on HUMAN's own customer network, which leans toward ecommerce, media and travel. It is not the whole web."
     },
     {
       "id": "cf_bots",
       "group": "context",
       "who": "Cloudflare Radar",
-      "label": "of web traffic was bots and agents, not people",
+      "label": "of HTTP requests came from bots, not people",
       "value": 57.4,
       "display": "57.4%",
       "unit": "%",
-      "period": "Jun 2026",
-      "src": "cloudflare_june",
+      "period": "early Jun 2026, a snapshot",
+      "src": "cloudflare_decoder",
       "cls": "reported",
       "verified": "partial",
-      "note": "The category is not clearly defined. Cloudflare's CEO said bots and called the data a bit messy, while press coverage described it as AI agents. The article's line that agents are most web traffic rests on figures like this one."
+      "note": "A reading of Cloudflare Radar's bot-versus-human chart, with no period stated. It counts all automated requests, not AI agents alone, and no AI agent share is given. Cloudflare's CEO said bots had passed people and credited agentic traffic for the speed. The article's line that agents are most web traffic rests on figures like this one. The Radar chart itself was not opened."
     },
     {
       "id": "cf_ai",
@@ -879,32 +1072,60 @@
       "note": "85.2% went to product and search pages. Agents browse far more than they buy today. Measured on HUMAN's own customer network, which leans toward ecommerce, media and travel. It is not the whole web."
     },
     {
+      "id": "bain_tx",
+      "group": "context",
+      "who": "Bain",
+      "label": "of global e-commerce transactions are made by agents",
+      "value": 0.4,
+      "display": "0.4%",
+      "unit": "%",
+      "period": "published Nov 2026",
+      "src": "bain_reality",
+      "cls": "estimate",
+      "verified": "partial",
+      "note": "And 0.2% of value. Bain gives no period or method for the figure. A counterweight to the influence figures: Bain also puts AI referrals under 1% of retailer traffic and finds 24% of US consumers use AI for shopping."
+    },
+    {
+      "id": "akamai_bf",
+      "group": "context",
+      "who": "Akamai",
+      "label": "of bot traffic worldwide comes from AI agents",
+      "value": 0.13,
+      "display": "0.13%",
+      "unit": "%",
+      "period": "stated Nov 2026, no period given",
+      "src": "akamai_bf",
+      "cls": "reported",
+      "verified": "yes",
+      "note": "Stated by Akamai for the internet as a whole, API and HTML traffic only. On Black Friday, agent traffic to retailers rose 54% from the day before, against 31% for people, and agent payment requests rose 145.5%. Akamai notes that a payment request is not a completed purchase."
+    },
+    {
       "id": "adobe_conv",
       "group": "context",
       "who": "Adobe Analytics",
       "label": "higher conversion for AI-referred visits than other visits, US retail",
-      "value": 90,
-      "display": "+90%",
+      "value": 72,
+      "display": "+72%",
       "unit": "%",
-      "period": "Sep 2026",
-      "src": "adobe_oct",
+      "period": "Cyber Monday, Nov 30, 2026",
+      "src": "adobe_cm",
       "cls": "reported",
       "verified": "yes",
-      "note": "It was 9% lower in August 2025. Revenue per visit was 83% higher in September 2026. Supports the article's unsourced line on better engagement."
+      "note": "The gap was 17% on Cyber Monday 2025. Revenue per visit was 103% higher. A single peak day, so not comparable with the +90% Adobe reported for the month of September. Supports the article's unsourced line on better engagement."
     },
     {
       "id": "adobe_growth",
       "group": "context",
       "who": "Adobe Analytics",
       "label": "year-over-year growth in AI-referred traffic to US retail",
-      "value": 71,
-      "display": "+71%",
+      "value": 91,
+      "display": "+91%",
       "unit": "%",
-      "period": "Sep 2026",
-      "src": "adobe_oct",
+      "period": "Cyber Monday, Nov 30, 2026",
+      "src": "adobe_cm",
       "cls": "reported",
       "verified": "yes",
-      "note": "Growth rates are falling as the base grows. Adobe reported +693% for the 2025 holiday season and +393% for Q1 2026."
+      "note": "Up 1,373% over two years. Adobe counts a visit when a shopper clicks a link from an AI source. Growth picked up in the holiday season after +62% in July and +71% in September."
     },
     {
       "id": "bought_in_ai",
@@ -925,14 +1146,17 @@
       "group": "context",
       "who": "MCP registry",
       "label": "servers listed in the official registry",
-      "value": 52141,
-      "display": "52,141",
+      "value": 89605,
+      "display": "89,605",
       "unit": "",
-      "period": "Oct 28, 2026",
+      "period": "Dec 11, 2026",
       "src": "mcp_registry",
+      "more": [
+        "mcp_oct"
+      ],
       "cls": "estimate",
       "verified": "yes",
-      "note": "A third-party crawl. The count includes 691 deprecated servers, and listing says nothing about quality."
+      "note": "Counted by this project from the registry's public API, one entry per server name. Includes 1,316 deprecated servers. A third-party crawl found 52,141 on Oct 28. Listing says nothing about quality."
     },
     {
       "id": "google_code",
@@ -967,9 +1191,14 @@
     {
       "id": "wau",
       "title": "ChatGPT weekly active users",
-      "desc": "Millions, from OpenAI statements. The 1B target for end-2025 arrived about seven months late.",
+      "desc": "Millions, from OpenAI statements. The 1B target for end-2025 was reached by August 2026. The last point is OpenAI's collective weekly users, a term it does not define.",
       "unit": "M",
       "src": "chatgpt_hist",
+      "more": [
+        "tc_900m",
+        "openai_1b",
+        "openai_devday"
+      ],
       "cls": "reported",
       "points": [
         {
@@ -999,6 +1228,10 @@
         {
           "t": "Feb 26",
           "v": 900
+        },
+        {
+          "t": "Aug 26",
+          "v": 1000
         },
         {
           "t": "Sep 26",
@@ -1132,17 +1365,19 @@
     },
     {
       "id": "adobe",
-      "title": "AI-referred retail traffic: growth is slowing",
-      "desc": "Year-over-year growth in AI-referred visits to US retail sites. Still growing fast, from an ever larger base.",
+      "title": "AI-referred retail traffic: year-over-year growth",
+      "desc": "Growth in AI-referred visits to US retail sites. It fell into mid-2026 as the base grew, then rose again through the holiday season. The last two bars are a part-month and a single day, not full periods.",
       "unit": "%",
-      "src": "adobe_oct",
+      "src": "adobe_cm",
       "more": [
         "adobe_holiday",
         "adobe_q1",
-        "adobe_jul"
+        "adobe_jul",
+        "adobe_oct",
+        "adobe_nov"
       ],
       "cls": "reported",
-      "hi": 3,
+      "hi": 5,
       "points": [
         {
           "t": "Hol 25",
@@ -1160,6 +1395,16 @@
         {
           "t": "Sep 26",
           "v": 71
+        },
+        {
+          "t": "Nov 26",
+          "v": 127,
+          "n": "Nov 1 to 22, 2026, via trade press"
+        },
+        {
+          "t": "CM 26",
+          "v": 91,
+          "n": "Cyber Monday, Nov 30, 2026"
         }
       ]
     }
@@ -1243,14 +1488,15 @@
     },
     {
       "name": "In-chat checkout already failed once",
-      "text": "Walmart saw purchases inside ChatGPT convert three times worse than clicking out to its own site, and OpenAI pulled Instant Checkout back in March 2026.",
+      "text": "Walmart saw purchases inside ChatGPT convert three times worse than clicking out to its own site, and in March 2026 OpenAI pulled Instant Checkout back, letting merchants use their own checkout.",
       "src": "walmart_ppc",
-      "src2": "stellagent"
+      "src2": "tc_checkout"
     },
     {
       "name": "Nobody owns the loss when an agent buys wrongly",
-      "text": "Card networks have no agent-specific dispute rule yet. One analyst expects the earliest in the April 2027 rules cycle.",
-      "src": "shopappy"
+      "text": "Card networks have no agent-specific dispute rule yet, and the trade analysis cited here expects the earliest in the April 2027 rules cycle. Wells Fargo's online agreement, effective Nov 24, 2026, holds customers liable for an agent's activity unless they can show they revoked its access.",
+      "src": "shopappy",
+      "src2": "wells_ab"
     },
     {
       "name": "Protocol announcements outrun adoption",
@@ -1259,9 +1505,9 @@
     },
     {
       "name": "Platforms can shut the door",
-      "text": "Amazon went to court over Perplexity's shopping agent. Sites blocked 17.5 to 21.3% of agentic requests in mid-2026.",
+      "text": "Amazon sued Perplexity over its shopping agent, and on Nov 30, 2026 a judge let part of the case go forward. Sites blocked 17.5 to 21.3% of agentic requests in June and July 2026.",
       "src": "human_jul",
-      "src2": "emarketer_perplexity"
+      "src2": "eweek_comet"
     },
     {
       "name": "Four in ten agent projects may be scrapped",
@@ -1320,12 +1566,6 @@
           "scope": "issued before a 2026 downward revision"
         },
         {
-          "src": "emarketer_ac",
-          "year": 2030,
-          "v": 134.1,
-          "scope": "revised figure, seen as a chart title only"
-        },
-        {
           "src": "ms_ac",
           "year": 2030,
           "lo": 190,
@@ -1346,7 +1586,7 @@
           "scope": "ceiling, all agent-orchestrated retail"
         }
       ],
-      "method": "Starts at EMARKETER's revised 2026 estimate of $19.74B. The conservative path lands on EMARKETER's own revised 2030 figure of about $134B, the base path on the low end of Morgan Stanley's 2030 range, and the accelerated path in the upper half of Bain's range. Publishers define the measure differently, so the dots are not like for like. The 2025 point is derived from EMARKETER's December 2025 projection, which put 2026 at about four times 2025."
+      "method": "Starts at EMARKETER's revised 2026 estimate of $19.74B for AI platform-driven sales. The base path lands on the low end of Morgan Stanley's 2030 range and the accelerated path in the upper half of Bain's range. The conservative path ends at about $134B, below every plotted 2030 forecast. It was set last edition on an EMARKETER chart title that could not be confirmed this month, so that figure is no longer plotted and the path is the dashboard's own. Publishers define the measure differently, so the dots are not like for like. EMARKETER's broader AI-driven series, which its open page does not define, is listed below. The 2025 point is derived from EMARKETER's December 2025 projection, read last edition as putting 2026 at about four times 2025; that derivation could not be re-checked this month."
     },
     {
       "id": "bots",
@@ -1366,7 +1606,7 @@
           "y": 2026,
           "v": 57.4,
           "c": "estimate",
-          "src": "cloudflare_june"
+          "src": "cloudflare_decoder"
         }
       ],
       "paths": {
@@ -1390,7 +1630,7 @@
         ]
       },
       "anchors": [],
-      "method": "2025 is Imperva's full-year figure. 2026 is a single Cloudflare reading from June standing in for the year, on a different measurement basis, so it is classed as an estimate. The base path adds about two points a year, close to the 2022 to 2025 pace. The accelerated path assumes consumer agents add a further point or two each year."
+      "method": "2025 is Imperva's full-year figure. 2026 is a single Cloudflare Radar snapshot from early June standing in for the year. It is on a different basis, HTTP requests on Cloudflare's network, so it is classed as an estimate. The base path adds about two points a year, close to the 2022 to 2025 pace. The accelerated path assumes consumer agents add a further point or two each year."
     },
     {
       "id": "agents",
@@ -1552,52 +1792,58 @@
       "hist": [
         {
           "y": 2025,
-          "v": 1765,
+          "v": 1787,
           "c": "estimate",
-          "src": "gartner_spend_may"
+          "src": "gartner_spend_sep"
         },
         {
           "y": 2026,
-          "v": 2670,
+          "v": 2746,
           "c": "estimate",
-          "src": "gartner_2q26"
+          "src": "gartner_spend_nov"
         }
       ],
       "paths": {
         "low": [
-          3300,
-          3800,
-          4300,
-          4750
+          3700,
+          4500,
+          5100,
+          5600
         ],
         "base": [
-          3631,
-          4394,
-          5185,
-          5962
+          4050,
+          5190,
+          6110,
+          7010
         ],
         "high": [
-          3900,
-          5000,
-          6100,
-          7200
+          4350,
+          5850,
+          7150,
+          8400
         ]
       },
       "anchors": [
         {
-          "src": "gartner_spend_may",
+          "src": "gartner_spend_nov",
           "year": 2027,
-          "v": 3493,
-          "scope": "May 2026 edition"
+          "v": 4050,
+          "scope": "November 2026 release"
+        },
+        {
+          "src": "gartner_3q26",
+          "year": 2030,
+          "v": 7010,
+          "scope": "3Q26 edition, read through a trade blog"
         },
         {
           "src": "gartner_2q26",
           "year": 2030,
           "v": 5950,
-          "scope": "July 2026 edition"
+          "scope": "July 2026 edition, superseded"
         }
       ],
-      "method": "The base path applies Gartner's stated growth rates (36%, 21%, 18%, 15%) to its 2026 estimate, which reproduces its $5.95T figure for 2030. The band is 20% either side by 2030. The 2025 and 2026 points come from different editions of the forecast, and Gartner raised its 2026 figure between May and July."
+      "method": "2025 and 2026 are Gartner's figures from its September and November 2026 releases, so the 2025 point is one edition older. The base path takes Gartner's $4.05T for 2027 from the November release, then adds the yearly increases reported from its 3Q26 forecast ($1.14T, $0.92T and $0.90T), which arrives at about $7.01T in 2030. The 2028 to 2030 figures were read through a trade blog, not on a Gartner page. The band is 20% either side by 2030. Gartner has raised this forecast through the year: its 2030 figure was $5.95T in July."
     }
   ],
   "outlook": [
@@ -1632,6 +1878,12 @@
       "src": "bain_ac"
     },
     {
+      "metric": "AI-driven share of US retail e-commerce (AI platforms and shopping assistants, base case), from 3.2% in 2026",
+      "year": "2030",
+      "value": "15.8%",
+      "src": "emarketer_us"
+    },
+    {
       "metric": "Agentic share of European B2C e-commerce",
       "year": "2030",
       "value": "10 to 20%",
@@ -1654,6 +1906,12 @@
       "year": "2028",
       "value": "90%, over $15T",
       "src": "gartner_pred"
+    },
+    {
+      "metric": "Large-company vendor contracts that include liability clauses for agent-initiated actions",
+      "year": "2028",
+      "value": "75%",
+      "src": "idc_fs27"
     },
     {
       "metric": "Agentic AI projects cancelled",
@@ -1686,7 +1944,7 @@
       "src": "idc_agents"
     },
     {
-      "metric": "Spending on software with agentic AI embedded",
+      "metric": "Spending on software with agentic AI embedded, July 2026 edition",
       "year": "2030",
       "value": "about $1.0T",
       "src": "gartner_2q26"
@@ -1810,22 +2068,40 @@
       "mechanism": "Assistants become the discovery and comparison layer and send pre-qualified traffic. Checkout still mostly completes on the merchant's own site, and the contest is over catalog access and who owns the customer.",
       "datapoints": [
         {
-          "metric": "AI-referred visits convert better than other visits",
-          "value": "+90%",
-          "date": "Sep 2026",
-          "src": "adobe_oct"
+          "metric": "AI-referred visits convert better than other visits, Cyber Monday",
+          "value": "+72%",
+          "date": "Nov 30, 2026",
+          "src": "adobe_cm"
         },
         {
-          "metric": "Shopify orders from AI search, year over year",
-          "value": "3.3x",
-          "date": "Q3 2026",
-          "src": "shopify_q3"
+          "metric": "Shopify orders from AI channels over the Black Friday weekend, year over year",
+          "value": "6.6x",
+          "date": "Nov 2026",
+          "src": "shopify_bfcm"
+        },
+        {
+          "metric": "Cyber Week online sales influenced by AI and agents, worldwide (Salesforce estimate)",
+          "value": "$77.5B",
+          "date": "Nov 24 to 30, 2026",
+          "src": "salesforce_cw"
+        },
+        {
+          "metric": "Share of global e-commerce transactions made by agents (Bain)",
+          "value": "0.4%",
+          "date": "Nov 2026",
+          "src": "bain_reality"
         },
         {
           "metric": "Agentic requests that reach checkout or payment",
           "value": "1.9%",
           "date": "Oct 2026",
           "src": "human_oct"
+        },
+        {
+          "metric": "Agentic sessions with a detected purchase (Microsoft Clarity, 979 commerce projects)",
+          "value": "about 0.2%",
+          "date": "Nov 18 to 30, 2026",
+          "src": "clarity_bf"
         },
         {
           "metric": "Walmart checkout inside ChatGPT vs click-out",
@@ -1867,6 +2143,12 @@
           "src": "digiday_chatgpt"
         },
         {
+          "metric": "ChatGPT ads annualised run rate on Cyber Monday, a single day (OpenAI CFO, via trade press)",
+          "value": "$3B",
+          "date": "Nov 30, 2026",
+          "src": "tnw_ads"
+        },
+        {
           "metric": "Profound Series D, GEO platform",
           "value": "$180M",
           "date": "Sep 2026",
@@ -1894,7 +2176,7 @@
       "mechanism": "Card networks add agent tokens, mandates and registries. Stablecoin rails target machine micropayments. In banking, agents that move deposits and shop for rates attack profits built on customer inertia.",
       "datapoints": [
         {
-          "metric": "Global bank profits at risk, most likely scenario",
+          "metric": "Global bank profits at risk if business models stay unchanged",
           "value": "$170B",
           "date": "Oct 2025",
           "src": "mckinsey_bank"
@@ -1910,6 +2192,12 @@
           "value": "23%",
           "date": "2026",
           "src": "forkast_europe"
+        },
+        {
+          "metric": "Wells Fargo agreement holds customers liable for an AI agent's activity unless they show access was revoked",
+          "value": "announced",
+          "date": "effective Nov 24, 2026",
+          "src": "wells_ab"
         }
       ],
       "impactYear": "2028",
@@ -1972,7 +2260,7 @@
       "mechanism": "Vertical agents do associate-level work, which moves pricing pressure from hours to outcomes.",
       "datapoints": [
         {
-          "metric": "Harvey funding round (secondary source)",
+          "metric": "Harvey funding round",
           "value": "$550M at $15.5B",
           "date": "Sep 2026",
           "src": "harvey"
@@ -2054,6 +2342,12 @@
           "value": "+39%",
           "date": "Q3 2026",
           "src": "cloudflare_q3"
+        },
+        {
+          "metric": "Akamai: growth in agent traffic to retailers on Black Friday from the day before, against +31% for people",
+          "value": "+54%",
+          "date": "Nov 2026",
+          "src": "akamai_bf"
         }
       ],
       "impactYear": "2027 at the edge, 2029 to 2030 for access networks",
@@ -2128,7 +2422,7 @@
           "src": "forrester_b2b"
         },
         {
-          "metric": "Natural Series A, B2B agent payments",
+          "metric": "Natural Series A, payments for AI agents",
           "value": "$30M",
           "date": "Jul 2026",
           "src": "natural"
@@ -2292,6 +2586,18 @@
           "value": "$80M",
           "date": "Feb 2026",
           "src": "braintrust"
+        },
+        {
+          "what": "CrowdStrike announced plans to acquire Fiddler for agent observability",
+          "value": "planned",
+          "date": "Nov 2026",
+          "src": "crowdstrike_fiddler"
+        },
+        {
+          "what": "F5 agreed to buy agent-security firm Zenity",
+          "value": "about $700M",
+          "date": "Dec 2026",
+          "src": "f5_zenity"
         }
       ]
     },
@@ -2378,9 +2684,9 @@
       ],
       "funding": [
         {
-          "what": "Sierra round, $15B valuation",
-          "value": "$950M",
-          "date": "May 2026",
+          "what": "Sierra Series F, $30B valuation",
+          "value": "$1.75B",
+          "date": "Nov 2026",
           "src": "sierra"
         },
         {
@@ -2451,8 +2757,8 @@
       ],
       "funding": [
         {
-          "what": "Tempo mainnet and Machine Payments Protocol live",
-          "value": "$5B valuation",
+          "what": "Tempo blockchain and Machine Payments Protocol",
+          "value": "live",
           "date": "Mar 2026",
           "src": "tempo_fortune"
         },
@@ -2463,10 +2769,16 @@
           "src": "catena"
         },
         {
-          "what": "x402 transactions on Base, 87% under 10 cents",
+          "what": "x402 transactions on Base, cumulative, 87% under 10 cents",
           "value": "138M+",
-          "date": "Q3 2026",
+          "date": "to Q3 2026",
           "src": "chainalysis_x402"
+        },
+        {
+          "what": "Issuers in Visa's Agentic Ready programme, across 45 markets",
+          "value": "175+",
+          "date": "Nov 2026",
+          "src": "visa_ready"
         }
       ]
     },
@@ -2524,9 +2836,15 @@
       "funding": [
         {
           "what": "Servers in the official MCP registry",
-          "value": "52,141",
-          "date": "Oct 2026",
+          "value": "89,605",
+          "date": "Dec 11, 2026",
           "src": "mcp_registry"
+        },
+        {
+          "what": "MCP SDK downloads in 30 days, up from 90M+ a year earlier",
+          "value": "700M+",
+          "date": "to Nov 23, 2026",
+          "src": "mcp_two"
         },
         {
           "what": "Public UCP implementations found in 3M+ sites",
@@ -2587,9 +2905,21 @@
           "src": "human_oct"
         },
         {
-          "what": "OpenAI closed its Atlas browser",
-          "value": "shut down",
-          "date": "Aug 2026",
+          "what": "Muse share of agent requests over the holiday weekend",
+          "value": "78%",
+          "date": "Nov 26 to 30, 2026",
+          "src": "human_bf"
+        },
+        {
+          "what": "Kernel Series B, browser infrastructure for agents, $600M valuation",
+          "value": "$60M",
+          "date": "Dec 2026",
+          "src": "kernel"
+        },
+        {
+          "what": "OpenAI announced it is retiring its Atlas browser",
+          "value": "sunset",
+          "date": "Jul 2026",
           "src": "atlas_shut"
         }
       ]
@@ -2641,6 +2971,12 @@
           "value": "announced",
           "date": "Jun 2026",
           "src": "apple_siri"
+        },
+        {
+          "what": "Siri AI gains five languages in iOS 27.2, still in beta and unavailable in the EU",
+          "value": "beta",
+          "date": "Oct 2026",
+          "src": "apple_ios272"
         }
       ]
     },
@@ -2797,42 +3133,62 @@
       {
         "status": "pass",
         "check": "Model arithmetic.",
-        "result": "Conservative, base and accelerated paths are ordered and rising for all six measures, and an independent re-implementation reproduced the base values."
+        "result": "Paths are ordered and rising for all six measures. The rebuilt AI spending path was re-added by the reviewer from Gartner's reported yearly increases."
       },
       {
         "status": "pass",
-        "check": "Source spot-check.",
-        "result": "68 figures matched the cited documents, including every number taken from the a16z article."
+        "check": "Re-verification of the previous edition.",
+        "result": "142 entries re-opened by two reviewers: 98 confirmed at the cited or a same-publisher page, 9 confirmed only through another page, 5 partly, and the rest corrected below or still unopened."
+      },
+      {
+        "status": "pass",
+        "check": "Independent review of this edition.",
+        "result": "A reviewer that made none of the edits opened the source of every changed figure. It raised 17 points, all corrected before publication."
       },
       {
         "status": "fixed",
-        "check": "Headline commerce measure.",
-        "result": "Relabelled from sales completed on AI platforms to sales driven through them, which is what EMARKETER measures. Its revised 2030 figure was added and now sets the conservative path."
+        "check": "EMARKETER 2030 figure.",
+        "result": "Last edition's $134.1B could not be confirmed. The chart title is behind a login and reads as either $134.1B or $13.41B. It is no longer plotted, and the conservative path is now marked as the dashboard's own."
       },
       {
         "status": "fixed",
-        "check": "Attribution.",
-        "result": "A shopper survey was wrongly credited to Similarweb, one risk merged two surveys under one source, and three series pointed at documents that held only part of their data. All re-sourced."
-      },
-      {
-        "status": "fixed",
-        "check": "Unsupported claims.",
-        "result": "A two-week claim about Meta Muse and two dated claims about Amazon blocking it had no cited source. Replaced with a sourced figure or removed."
-      },
-      {
-        "status": "fixed",
-        "check": "Evidence class and dates.",
-        "result": "One Gartner market figure was marked reported and is now an estimate. Seven source dates corrected."
-      },
-      {
-        "status": "open",
         "check": "Bots versus agents.",
-        "result": "Cloudflare's 57.4% is described as bots by its CEO and as AI agents in press coverage. Shown as partly confirmed."
+        "result": "Cloudflare's 57.4% is all automated HTTP requests, not AI agents alone. Label, note and source changed to say so. The Radar chart itself was not opened."
+      },
+      {
+        "status": "fixed",
+        "check": "OpenAI pages.",
+        "result": "The 1.2B weekly users figure is now cited to OpenAI's own DevDay recap, which calls it a collective figure and does not define it."
+      },
+      {
+        "status": "fixed",
+        "check": "Gartner AI spending.",
+        "result": "2025, 2026 and 2027 updated from Gartner's September and November releases. The 2030 figure of $7.01T was read through a trade blog only."
+      },
+      {
+        "status": "fixed",
+        "check": "Attribution and wording.",
+        "result": "Corrected: a bank-profit figure wrongly called the most likely scenario, a start-up wrongly described as B2B, a valuation dated to the wrong year, an analyst estimate credited to a third party, a Muse launch note with two unsourced claims, and a removed Deloitte forecast that was not on the page cited."
+      },
+      {
+        "status": "fixed",
+        "check": "Sources and dates.",
+        "result": "Nine secondary sources replaced with the original or tier-one coverage, among them Harvey, Profound, Braintrust and OpenAI. Eight publication dates corrected."
       },
       {
         "status": "open",
         "check": "Not opened.",
-        "result": "Twelve figures could not be found on the page cited and 19 funding items were not re-checked this edition. OpenAI's own pages were unreachable."
+        "result": "18 forecast sources could not be opened this month (IDC, Juniper, Capgemini, Roland Berger, MarketsandMarkets, Grand View and others) and are carried over unchanged. Research ran out of search budget, so several publishers and five sectors were not searched for new material."
+      },
+      {
+        "status": "open",
+        "check": "Derived or thin figures.",
+        "result": "The 2025 point for AI-platform commerce rests on a derivation that could not be re-checked. Three intermediate points of the Similarweb series and GitHub's prior-year commit and merge counts were not found on an open page. Bain's 0.4% carries no period or method."
+      },
+      {
+        "status": "open",
+        "check": "Waiting on publishers.",
+        "result": "HUMAN had published no November monthly edition and Cloudflare no 2026 Year in Review by Dec 11. October figures stay in place."
       }
     ],
     "ux": [
@@ -2884,6 +3240,11 @@
     ]
   },
   "changelog": [
+    {
+      "version": "2026.12",
+      "date": "Dec 11, 2026",
+      "text": "Holiday-season edition. Five signals added (Shopify and Salesforce Cyber Week results, a16z's follow-up test, Bain and Akamai counterweights), now 31. Adobe, MCP registry, ChatGPT and Similarweb figures refreshed. The AI spending path was rebuilt on Gartner's November forecast ($4.05T in 2027, about $7.01T in 2030). EMARKETER's unconfirmed 2030 figure was taken off the chart. Two forecasts added to the list (EMARKETER, IDC), now 21. Sierra, Kernel, Visa, CrowdStrike and F5 items added to technologies. No sector score or mainstream year changed."
+    },
     {
       "version": "2026.11",
       "date": "Nov 11, 2026",
